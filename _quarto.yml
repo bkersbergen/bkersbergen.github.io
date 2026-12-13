@@ -16,6 +16,8 @@ website:
         href: teaching.qmd
       - text: "Service"
         href: service.qmd
+      - text: "Academic Atlas"
+        href: academic-atlas.qmd
       - text: "Contact"
         href: contact.qmd
 

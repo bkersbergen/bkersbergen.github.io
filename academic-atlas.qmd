@@ -1,0 +1,12 @@
+---
+title: "Academic Atlas"
+page-layout: full
+toc: false
+lang: en
+---
+
+```{=html}
+<div id="academic-atlas" lang="en"></div>
+<script src="misc/academic-atlas/data.js"></script>
+<script src="misc/academic-atlas/atlas.js"></script>
+```

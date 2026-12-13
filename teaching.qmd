@@ -1,23 +1,8 @@
 ---
-title: "Teaching, Talks, and Outreach"
+title: "Outreach, Talks, and Teaching"
 ---
 
-## Teaching
-
-- Teaching assistant for the Data Preparation for Machine Learning course for master's students at the University of Amsterdam and Vrije Universiteit Amsterdam (2024).
-- Teaching assistant for the Big Data course for master's students at the University of Amsterdam (2022).
-
-## Guest lectures and talks
-
-- Guest lecture for the Econometrics master's students at the University of Amsterdam on often-bought-together product recommendations (2024). [Course page](https://ase.uva.nl/content/masters/econometrics/econometrics.html)
-- Guest lecture for the AI and Data Science master's students in the Big Data course at the University of Amsterdam on category-prediction recommendations (2024).
-- Guest lecture for the Econometrics master's students at the University of Amsterdam on self-supervised contrastive learning for product recommendations (2023). [Course page](https://ase.uva.nl/content/masters/econometrics/econometrics.html)
-- Guest lecture at Tilburg University on session-based recommendations, their use in industry, and our work on the topic (2022). [Tilburg University](https://www.tilburguniversity.edu/nl)
-- Guest lecture for the Econometrics master's students at the University of Amsterdam on category-prediction recommendations (2022). [Course page](https://ase.uva.nl/content/masters/econometrics/econometrics.html)
-- Guest lecture on bol.com's "verder kijken" recommendations for bachelor's students in the Data Mining class (2022). [University of Technology Delft](https://www.wis.ewi.tudelft.nl/)
-- Guest lecture at Tilburg University on retail recommendations for master's students in Customer Analytics (2021). [Tilburg University](https://www.tilburguniversity.edu/nl)
-
-## Research and industry outreach
+## Research outreach
 
 - Presented at RecSys 2025 on the KMC-Shapley algorithm for calculating Data Shapley values and optimizing sequential k-nearest-neighbor recommendation systems. [Illoominate on GitHub](https://github.com/bkersbergen/illoominate)
 - Presented our work on *ETUDE - Evaluating the Inference Latency of Session-Based Recommendation Models at Scale* at the IEEE International Conference on Data Engineering (ICDE 2024). [ICDE 2024](https://icde2024.github.io/industry.html)
@@ -29,3 +14,20 @@ title: "Teaching, Talks, and Outreach"
 - Joined the bol.com Techlab podcast to discuss the AI for Retail Lab and recommender systems (2021). [Podcast](https://techlab.bol.com/ai-for-retail-lab-on-recommendations-podcast/)
 - Participated in the ICAI Day poster session on AI and climate change (2022). [ICAI Day](https://icai.ai/event/icai-day-fall-edition-2022/)
 - Open-sourced Serenade, a Rust-based k-nearest-neighbor recommender system powering product recommendations at bol.com (2022). [Serenade on GitHub](https://github.com/bolcom/serenade/)
+
+
+## Guest lectures and talks
+
+- Guest lecture for the Econometrics master's students at the University of Amsterdam on often-bought-together product recommendations (2024). [Course page](https://ase.uva.nl/content/masters/econometrics/econometrics.html)
+- Guest lecture for the AI and Data Science master's students in the Big Data course at the University of Amsterdam on category-prediction recommendations (2024).
+- Guest lecture for the Econometrics master's students at the University of Amsterdam on self-supervised contrastive learning for product recommendations (2023). [Course page](https://ase.uva.nl/content/masters/econometrics/econometrics.html)
+- Guest lecture at Tilburg University on session-based recommendations, their use in industry, and our work on the topic (2022). [Tilburg University](https://www.tilburguniversity.edu/nl)
+- Guest lecture for the Econometrics master's students at the University of Amsterdam on category-prediction recommendations (2022). [Course page](https://ase.uva.nl/content/masters/econometrics/econometrics.html)
+- Guest lecture on bol.com's "verder kijken" recommendations for bachelor's students in the Data Mining class (2022). [University of Technology Delft](https://www.wis.ewi.tudelft.nl/)
+- Guest lecture at Tilburg University on retail recommendations for master's students in Customer Analytics (2021). [Tilburg University](https://www.tilburguniversity.edu/nl)
+
+
+## Teaching
+
+- Teaching assistant for the Data Preparation for Machine Learning course for master's students at the University of Amsterdam and Vrije Universiteit Amsterdam (2024).
+- Teaching assistant for the Big Data course for master's students at the University of Amsterdam (2022).
