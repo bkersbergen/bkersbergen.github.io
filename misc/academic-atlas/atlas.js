@@ -22,7 +22,7 @@ button:hover,.person:hover,.controls,.avatar{background:var(--tint)}.tags button
 <main><div class=row><div id=title><div class=eyebrow>Barrie Kersbergen · Academic genealogy</div><h1 id="viewTitle"></h1><p></p></div><div class=stat></div></div>
 <article><div class=stage><div id=canvas></div><div id=tools></div></div><aside>Loading the atlas…</aside></article>
 <div class=controls><div><b id=g></b><br><small id=scope></small></div><div class=range><input aria-label="Generations back" type=range min=0><div class=row><span>Barrie · 2025</span><span id=end></span></div></div><button id=play>Play</button></div>
-<div class="row foot"><span>Based on Barrie Kersbergen’s academic family tree</span><button id="sources">Sources &amp; method</button></div></main>
+<div class="row foot"><span></span><button id="sources">Sources &amp; method</button></div></main>
 <dialog><div class=row><h2>Sources &amp; method</h2><button class=pill id="dismiss">Close</button></div>
 <p>The 236 names, institutions, years and 281 links come from Barrie Kersbergen’s 2025 PDF. The earliest links may describe teaching or intellectual mentorship. A generation is the shortest number of links back from Barrie. Years are shown as recorded, not as birth dates.</p>
 <p>Fields are editorial interpretations of scholars’ work. Modern categories simplify historical disciplines. A scholar may appear in several fields, once in each pair. Missing tags mean that a field was left open. These classifications are provisional.</p>
